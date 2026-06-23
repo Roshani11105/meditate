@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# SQLite database
+instance/*.db
+*.sqlite3
+
+# Flask stuff
+*.log
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
